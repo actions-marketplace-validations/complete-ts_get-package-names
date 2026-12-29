@@ -15,22 +15,21 @@
   "author": "Zamiell",
   "type": "commonjs",
   "scripts": {
-    "build": "tsx ./scripts/build.mts",
-    "lint": "tsx ./scripts/lint.mts",
+    "build": "bun ./scripts/build.mts",
+    "lint": "bun ./scripts/lint.mts",
     "publish": "complete-cli publish",
-    "start": "tsx ./src/main.ts",
+    "start": "bun ./src/main.ts",
     "update": "complete-cli update"
   },
   "dependencies": {
     "@actions/core": "3.0.1"
   },
   "devDependencies": {
-    "@types/node": "26.0.1",
-    "complete-cli": "1.5.31",
-    "complete-lint": "5.20.0",
-    "complete-node": "17.0.2",
-    "esbuild": "0.28.1",
-    "tsx": "4.22.4",
+    "@types/node": "26.6.11",
+    "complete-cli": "1.5.36",
+    "complete-lint": "5.28.8",
+    "complete-node": "18.1.2",
+    "esbuild": "0.28.2",
     "typescript": "6.0.3"
   }
 }
